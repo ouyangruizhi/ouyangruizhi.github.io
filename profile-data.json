@@ -85,6 +85,42 @@
   ],
   "competition_projects": [
     {
+      "pinned": true,
+      "title": {
+        "zh": "RSNA Knee Abnormality Detection",
+        "en": "RSNA Knee Abnormality Detection"
+      },
+      "description": {
+        "zh": "融合多个模型在不同成像平面上的预测结果，从膝关节 MRI 中识别 12 类异常。",
+        "en": "Combined model predictions across MRI planes to detect 12 types of knee abnormalities."
+      },
+      "label": {
+        "zh": "Kaggle · 2026.10",
+        "en": "Kaggle · October 2026"
+      },
+      "url": "https://www.kaggle.com/competitions/rsna-knee-abnormality-detection",
+      "tags": [
+        "MRI",
+        "Multi-label classification",
+        "Model ensembling"
+      ],
+      "date": "2026-10",
+      "result": {
+        "metric": "Macro ROC AUC",
+        "score": "0.943",
+        "rank": 343,
+        "teams": 6299,
+        "leaderboard": "private",
+        "status": "final",
+        "url": "https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard",
+        "medal": {
+          "zh": "竞赛铜牌",
+          "en": "Competition Bronze Medal",
+          "url": "https://www.kaggle.com/certification/competitions/ou20040313/rsna-knee-abnormality-detection"
+        }
+      }
+    },
+    {
       "title": {
         "zh": "奥运奖牌预测与国家聚类",
         "en": "Olympic medal prediction and country clustering"
