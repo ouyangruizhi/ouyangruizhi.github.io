@@ -44,7 +44,8 @@ for lang in ['zh','en']:
   label=e(p['label'][lang])
   if result and result.get('medal'):
    medal=result['medal']
-   label+=' · <strong>'+link(medal[lang],medal['url'])+'</strong>'
+   medal_label=e(medal[lang]+T('证书',' certificate'))
+   label+=f' · <a href="{e(medal["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{medal_label}" title="{medal_label}">{e(medal["icon"])}</a>'
   parts.append('<article class="project"><p class="project-label">'+label+'</p><h3>'+e(p['title'][lang])+'</h3><p>'+e(p['description'][lang])+'</p>'+result_html+'<div class="tags">'+''.join('<span>'+e(t if en else tag_zh.get(t,t))+'</span>' for t in p['tags'])+'</div>'+link(T('查看项目','View project'),p['url'])+'</article>')
  parts.append('</div></details></div><div class="project-section"><h3 class="subheading">'+T('专利与软著','Patents & Software Copyrights')+'</h3><div class="ip-table-scroll"><table class="ip-table"><thead><tr><th scope="col">'+T('日期','Date')+'</th><th scope="col">'+T('名称','Title')+'</th><th scope="col">'+T('类型','Type')+'</th><th scope="col">'+T('登记/公开号','Registration / publication no.')+'</th><th scope="col">'+T('署名','Contribution')+'</th></tr></thead><tbody>')
  for item in sorted(d['intellectual_property'],key=lambda item:(0 if item['kind']=='patent' else 1,item.get('contribution_order',1),-int(item['date'].replace('-','')))):

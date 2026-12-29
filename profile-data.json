@@ -114,6 +114,7 @@
         "status": "final",
         "url": "https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard",
         "medal": {
+          "icon": "🥉",
           "zh": "竞赛铜牌",
           "en": "Competition Bronze Medal",
           "url": "https://www.kaggle.com/certification/competitions/ou20040313/rsna-knee-abnormality-detection"
